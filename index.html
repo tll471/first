@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        .test
+        {
+            background-color: aquamarine;
+        }
+        .dark
+        {
+            background-color: gray;
+        }
+        .light
+        {
+            background-color: rgb(240, 240, 198);
+            width: 300px;
+            text-align: center;
+            margin:  0 auto;
+            margin-top: 20px;
+
+        }
+    </style>
+
+</head>
+<body>
+    <div id="main"></div>
+
+    <script type="text/babel">
+
+        const testclass = "light";
+
+        let MyStyle={
+            fontFamily:"Verdana",
+            border:"2px, solid, black",
+            borderRadius:"10px"
+        }
+        let pictureStyle={
+            width:"200px",
+            height:"300px",
+            margin:"2px"
+        }
+
+        let div = document.querySelector("#main");
+        const root = ReactDOM.createRoot(div);
+
+        root.render(
+            <div className = {testclass} style={MyStyle}>
+                
+                <p>Название: Грокаем алгоритмы</p>
+                <p>Жанр: научный</p>
+                <p>Страниц: 352</p>
+
+                <img src="./1.jpg" alt="ee" style={pictureStyle}></img>
+            </div>
+        )
+
+    </script>
+
+</body>
+</html>
